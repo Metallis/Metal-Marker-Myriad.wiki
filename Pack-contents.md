@@ -19,5 +19,5 @@ The MMM Pack currently contains (in order of addition):
  - Horn of Maguuma
    - Orb paths for quick daily Map Currency
  - Adventures
-   - NKC Sqift Skiffs with "gear switching" to teach you some intermediate-level understanding of using a Skiff!
+   - NKC Swift Skiffs with "gear switching" to teach you some intermediate-level understanding of using a Skiff!
    - Drizzlewood Coast's Ox's Yoke has paths that the "bad orbs" follow, can be used in conjunction with Tekkit's or other routing.
