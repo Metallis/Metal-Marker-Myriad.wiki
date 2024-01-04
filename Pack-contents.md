@@ -17,7 +17,7 @@ The MMM Pack currently contains (in order of addition):
  - Bjora Marches Essence Chest Farm
    - Starts at Kodan Camp (Western WP) after Drakkar and moves East.
  - Horn of Maguuma
-   - Orb paths for quick daily Map Currency
+   - Orb paths for quick daily Map Currency (Thanks to [Luaren](https://www.youtube.com/@Luaren) for the collab!)
  - Adventures
    - NKC Swift Skiffs with "gear switching" to teach you some intermediate-level understanding of using a Skiff!
    - Drizzlewood Coast's Ox's Yoke has paths that the "bad orbs" follow, can be used in conjunction with Tekkit's or other routing.
