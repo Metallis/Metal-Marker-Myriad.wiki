@@ -3,8 +3,9 @@ The MMM Pack currently contains (in order of addition):
    - Known nodes marked for the 4 ingredients, primarily Kale
  - Chunk of Petrified Echovald Resin farming route originally from [Unskippable Cutscene](https://www.youtube.com/watch?v=7SXbg_C-9Lk).
  - PSNA
-   - Markers near LA and Mistlock banks to get you started. They copy the nearest WP for all 6 at once and there's trails leading right to the vendor.
+   - Markers near LA, Racial City and Mistlock banks to get you started. They copy the nearest WP for all 6 at once and there's trails leading right to the vendor.
    - Trails and copied WPs change exactly as the vendors move.
+   - There is also a script function that allows you to copy the WPs from anywhere! It can be found under Scripts within the Pathing category tree
  - Dragon Bash Zhaitaffy farming in Hoelbrak
    - Optimized with WPs, but may be less efficient if you have long load times.
    - More efficient than even Tekkit's enhanced run with the additional Pinatas added in 2022.
@@ -15,3 +16,8 @@ The MMM Pack currently contains (in order of addition):
    - Event locations marked in 4 maps: Kessex Hills, Queensdale (supposedly?), Brisban Wildlands, Gendarran Fields.
  - Bjora Marches Essence Chest Farm
    - Starts at Kodan Camp (Western WP) after Drakkar and moves East.
+ - Horn of Maguuma
+   - Orb paths for quick daily Map Currency
+ - Adventures
+   - NKC Sqift Skiffs with "gear switching" to teach you some intermediate-level understanding of using a Skiff!
+   - Drizzlewood Coast's Ox's Yoke has paths that the "bad orbs" follow, can be used in conjunction with Tekkit's or other routing.
